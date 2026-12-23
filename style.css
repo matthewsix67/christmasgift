@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Sacramento&display=swap');
+
 :root{--cream:#fff9f1;--pink:#f5d9d7;--rose:#b45e68;--red:#934b56;--ink:#4b3536;--muted:#987c7b;--green:#637c68}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-index:-1;background-image:radial-gradient(#b98c80 .6px,transparent .6px);background-size:12px 12px}
@@ -15,3 +16,6 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-
 .final-note{text-align:center;padding-top:100px;padding-bottom:100px;background:radial-gradient(ellipse at center,#f8e5e0 0,transparent 68%)}.final-star{font-size:42px;color:#c88c8a}.final-note .script{margin:10px 0}.final-note h2{font-size:clamp(42px,9vw,68px);margin:5px 0 18px}.final-copy{max-width:340px;margin:0 auto;color:var(--muted);font-size:13px;line-height:1.9}.big-heart{font-size:48px;color:var(--rose);margin:25px}footer{text-align:center;padding:25px 15px;border-top:1px solid #ead8d0;color:#a78b84;font:18px 'Sacramento'}
 @media(min-width:700px){.photo-grid{gap:40px 35px}.polaroid{padding:14px 14px 20px}.hero{min-height:720px}.page{padding-top:110px;padding-bottom:110px}}
 @media(max-width:420px){.music-card{grid-template-columns:1fr;text-align:center}.record{margin:auto}.music-desc{margin:auto}.audio-wrap{justify-content:center}.hero-sticker{right:9%;top:17%}.photo-grid{gap:18px 13px}.polaroid{padding:7px 7px 12px}.polaroid figcaption{font-size:16px}}
+.memories .section-title {
+    margin-bottom: 50px;
+}
